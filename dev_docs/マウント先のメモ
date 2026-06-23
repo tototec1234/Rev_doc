@@ -1,0 +1,13 @@
+root@torinoue-VirtualBox:/var/lib/docker/volumes/srcs_wordpress_data/_data# ls -la
+total 8
+drwxr-xr-x 2 root root 4096 Apr 20 16:20 .
+drwx-----x 3 root root 4096 Apr 20 16:20 ..
+root@torinoue-VirtualBox:/var/lib/docker/volumes/srcs_wordpress_data/_data# cd ../
+root@torinoue-VirtualBox:/var/lib/docker/volumes/srcs_wordpress_data# ls
+_data  opts.json
+
+root@torinoue-VirtualBox:/var/lib/docker/volumes/srcs_wordpress_data# cat opts.json 
+{"MountType":"none","MountOpts":"bind","MountDevice":"/home/torinoue/data/wordpress","Quota":{"Size":0}}root@torinoue-VirtualBox:/var/lib/docker/volumes/srcs_wordpress_da
+
+
+root@torinoue-VirtualBox:/var/lib/docker/volumes/srcs_wordpress_data# 
